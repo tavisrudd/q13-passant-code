@@ -1,6 +1,6 @@
 # Reconstructing PG(2,13), Its Conic, and Polarity from the Minimum Words of a Binary Conic Code
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21783970-blue.svg)](https://doi.org/10.5281/zenodo.21783970)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21783970-blue.svg)](https://doi.org/10.5281/zenodo.21783970) · Originally published 2026-08-04 ([10.5281/zenodo.21783971](https://doi.org/10.5281/zenodo.21783971))
 
 [Read the paper (PDF).](passant_code_q13.pdf)
 
@@ -58,6 +58,16 @@ The current release intentionally excludes the formal companion; a future
 version will add it. Until then, the trust table in the
 manuscript is the authority on which claims are kernel-checked Lean theorems,
 compiled-evaluation leaves, exact executions, or explicit human transports.
+
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with proof
+exploration, literature research, symbolic and finite computation, code and
+formal-proof development, verification, and manuscript drafting and revision.
+The author checked the resulting arguments, computations, code, and cited
+sources, reviewed and edited all AI-assisted material, and assumes
+responsibility for all content.
 
 ## License
 
