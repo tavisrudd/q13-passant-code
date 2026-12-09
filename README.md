@@ -24,13 +24,8 @@ eight and ten, replacing the corresponding subset and syndrome searches.
 
 The theorem is a standalone coding result, developed from the computational
 companion of *Reconstructing the Clebsch Code from Its Deep-Hole Syndrome
-Locus* (concept DOI
-[`10.5281/zenodo.21650878`](https://doi.org/10.5281/zenodo.21650878)).  Reading
-that paper is not needed here. This paper belongs to the five-paper *Clebsch:
-Rigidity from Sparse Shadows* series. The MDS--CSS transversal-groups paper and
-*Balanced Cuts of Conference Matrices: Squared-Spectrum Rigidity and Hermitian
-Holonomy* are related unnumbered companions. The papers
-share context but are logically independent entry points.
+Locus* ([`10.5281/zenodo.21652792`](https://doi.org/10.5281/zenodo.21652792)).  Reading
+that paper is not needed here.
 
 ## Building and checking
 
@@ -44,8 +39,9 @@ build uses a Nix-pinned TeX environment.
 
 ## Verification surface
 
-The proof is human and structural.  Exact theta and moment certificates replace
-the earlier weight-eight subset and weight-ten syndrome searches.  Everything
+The proof is human and structural.  The weight-eight and weight-ten bounds used
+by the proof come from exact theta and moment certificates; the weight-eight
+subset and weight-ten syndrome searches are kept as independent replays.  Everything
 under `verification/` checks those certificates together with the minimum
 layer, pair-only reconstruction, homogeneous geometry, the ambient plane, and
 the hidden field; `verification/README.md` describes each program and states
@@ -58,6 +54,18 @@ The current release intentionally excludes the formal companion; a future
 version will add it. Until then, the trust table in the
 manuscript is the authority on which claims are kernel-checked Lean theorems,
 compiled-evaluation leaves, exact executions, or explicit human transports.
+
+## Clebsch: Rigidity from Sparse Shadows
+
+This is Paper IV of the five-paper series *Clebsch: Rigidity from Sparse Shadows*. The order is expository: each paper is logically independent of the others.
+
+- **I.** [*Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus*](https://doi.org/10.5281/zenodo.21652792)
+- **II.** [*Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*](https://doi.org/10.5281/zenodo.21682217)
+- **III.** [*The Clebsch Cubic: Hitchin's Icosahedral Double Cover and Conference-Matrix Rigidity*](https://doi.org/10.5281/zenodo.21682515)
+- **IV.** *Reconstructing PG(2,13), Its Conic, and Polarity from the Minimum Words of a Binary Conic Code* (this paper)
+- **V.** [*Chordal and Conference Cubics: Reconstruction and a Residual C₂-Torsor*](https://doi.org/10.5281/zenodo.21895530)
+
+Related unnumbered companions: [*Exact Transversal Logical Groups of Quantum MDS–CSS Codes*](https://doi.org/10.5281/zenodo.21766797) and [*Balanced Cuts of Conference Matrices: Squared-Spectrum Rigidity and Hermitian Holonomy*](https://doi.org/10.5281/zenodo.21766747).
 
 ## AI assistance
 

@@ -23,10 +23,10 @@ weight-twelve leaf exhausts the four pencil-profile domains and identifies their
 the four disjoint 14-support orbit slices; the point stabilizer acts transitively on each slice.
 Its association transport proves that every displayed orbit spans the rho-zero kernel.
 Its formal scope is strictly smaller than the complete release theorem.
-The old normalized weight-eight terminal is retained as an independent
-semantic transport; the theorem-facing bound now uses the exact theta
-certificate and its kernel-checked quadratic-form implication. The old
-weight-ten syndrome shards are likewise retained as an independent replay;
+The normalized weight-eight terminal is an independent semantic
+transport; the theorem-facing bound uses the exact theta certificate and its
+kernel-checked quadratic-form implication. The weight-ten syndrome shards are
+likewise an independent replay;
 the theorem-facing proof uses the global moment and stabilizer certificates.
 The normalized transport terminals remain
 `TavisRuddFiniteGeom.Papers.Q13PassantCode.SemanticGate.weightEight_semantic_transport`.
