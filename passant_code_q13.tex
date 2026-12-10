@@ -32,7 +32,7 @@
 \title{Reconstructing $\PG(2,13)$, Its Conic, and Polarity\\
 from the Minimum Words of a Binary Conic Code}
 \author{Tavis Rudd}
-\date{November 2026}
+\date{December 2026}
 
 \begin{document}
 \maketitle
@@ -1067,7 +1067,8 @@ presentation up to isomorphism.
 {\scriptsize II}  & beneath it, paired chords turn true;\\
 {\scriptsize III} & through paired veils, the two sheets exchange;\\
 {\scriptsize IV}  & \textbf{from bare, whispered words, a plane rises;}\\
-{\scriptsize V}   & beneath one form, two shadows, a hidden twist between.
+{\scriptsize V}   & beneath one form, two shadows, a hidden twist between;\\
+{\scriptsize VI}  & in one line of forms, every shadow comes to rest.
 \end{tabular}
 \end{center}
 
@@ -1079,33 +1080,36 @@ presentation up to isomorphism.
     align=center,font=\footnotesize,minimum height=9mm,text width=34mm,
     inner sep=2.5pt},
   active/.style={paper,very thick,fill=black!12},
-  hinge/.style={paper,thick},
   package/.style={paper,text width=48mm}
 ]
 \node[paper]   (p1) at (0,1.9) {\textbf{I}\\deep-hole\\conference cubic};
 \node[paper]   (p2) at (0,0.35) {\textbf{II}\\matching-quotient\\cubic moment};
 \node[paper]   (p3) at (0,-1.2) {\textbf{III}\\incidence cover\\conference cubic};
-\node[hinge]   (p5) at (5.5,0.35) {\textbf{V}\\marked cubic\\correspondence};
-\node[package] (gold) at (10.6,0.35) {one six-axis carrier\\conference \(+\) chordal};
+\node[paper]   (p5) at (5.5,0.35) {\textbf{V}\\icosahedral\\cubic pencil};
+\node[paper]   (p6) at (5.5,2.3) {\textbf{VI}\\equivariant Pfaffian\\presentations};
+\node[package] (gold) at (10.6,0.35) {six points and \(A_5\)\\from the conference cubic\\or the chordal pair};
 \node[active]  (p4) at (0,-3.6) {\textbf{IV}\\minimum-word pairs};
 \node[package] (plane) at (5.5,-3.6) {marked conic plane and polarity\\with an \(\F_8\)-marking};
-\draw[<->] (p1.east) -- ([yshift=3mm]p5.west);
-\draw[<->] (p2.east) -- (p5.west);
-\draw[<->] (p3.east) -- ([yshift=-3mm]p5.west);
+\draw[->] (p1.east) -- ([yshift=3mm]p5.west);
+\draw[->] (p2.east) -- (p5.west);
+\draw[->] (p3.east) -- ([yshift=-3mm]p5.west);
+\draw[->] (p5.north) -- (p6.south);
 \draw[->,thick] (p5.east) -- (gold.west);
 \draw[->,thick] (p4.east) -- (plane.west);
 \end{tikzpicture}
-\caption{Programme map.  The upper double arrows are Paper~V's marked
-transports and returns between the chordal and conference shadows; the right
-arrow is its common-carrier reconstruction.  The lower solid arrow is
-Paper~IV's independent minimum-word reconstruction.  Only Paper~V's
-global-negation/\(\F_4\) torsor and Paper~IV's \(\F_8\) Frobenius-orbit
-marking are compared across the two branches; the chordal-line torsor is not.}
+\caption{Programme map.  Papers~I and~III produce the conference cubic, and
+Paper~II a chordal cubic, as members of the pencil studied in Paper~V; the
+right arrow is the reconstruction theorem of Paper~V, and the upper arrow
+leads to Paper~VI, which presents every member of the pencil as the Pfaffian
+of an equivariant skew matrix.  The lower arrow is Paper~IV's independent
+minimum-word reconstruction.  Only the sign torsor with its
+\(\F_4\)-description and Paper~IV's \(\F_8\) Frobenius-orbit marking are
+compared across the two branches.  This paper is shaded.}
 \label{fig:programme-map}
 \end{figure}
 
-The five papers are logically independent; the map records reconstruction
-correspondences and thematic relations, not proof dependencies.
+The six papers are logically independent; the map records thematic
+relations, not proof dependencies.
 
 Here the sparse shadow is literal: the \(364\) minimum words of the binary
 conic code are the starting data, and their weighted pair concurrences are
@@ -1114,6 +1118,11 @@ the only input the reconstruction uses.
 This paper's place in the programme is methodological: minimum-word pairs give
 a separate instance in which sparse data recover a substantially richer marked
 source.
+
+Paper~VI, \emph{Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil}
+\cite{RuddPencil2026}, lies on the other branch: it studies the cubic
+threefolds of the pencil of Paper~V, and no map to the present construction
+is asserted.
 
 \section*{AI assistance disclosure}
 
@@ -1166,6 +1175,11 @@ L.~Ma, S.~Liu, and Z.~Tian,
 \newblock The binary codes generated from quadrics in projective spaces,
 \newblock \emph{AIMS Mathematics} \textbf{9} (2024), 29333--29345.
 \newblock doi:10.3934/math.20241421.
+
+\bibitem{RuddPencil2026}
+T.~Rudd,
+\newblock Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil,
+\newblock preprint (2026), doi:10.5281/zenodo.25031479.
 
 \bibitem{Tranchida2024}
 P.~Tranchida,
