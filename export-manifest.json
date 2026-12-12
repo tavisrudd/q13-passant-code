@@ -1,5 +1,5 @@
 {
-  "content_sha256": "0f6e713cad46f68649ff6ff99cda853c3f41730d030fa0c9fe8e300a0563c5aa",
+  "content_sha256": "e434704faad7823bfdfc24e917b18e4e2efe0ae5dc38ab730a6ea559142fc4c3",
   "excluded_path_count": 229,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -69,17 +69,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "66435c17b626dfc9cc3ed6778d060c3af619d6536ec2694ee548cb2a99d7871e",
+      "sha256": "0bedb306d9bce860bbfb06cfd29e7a42e241e2b2bf1a3d17886447615e5a8bf6",
       "source_blob": null
     },
     {
-      "bytes": 4938,
+      "bytes": 5995,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "8a6a3b5e978f6b39b3ea1694e26b4e65b687c8f3db69333d234c67a4634e5ec4",
-      "source_blob": "e50de1f3abe91f6ca3b13ab1ad4e99bc469199c5"
+      "sha256": "89a2b6e7cb7bb49bad54db87d0724c3808049dba62cd7fc3d43caf01a68df17e",
+      "source_blob": "be0ace54a3c857b66a9cc443640d96de91583634"
     },
     {
       "bytes": 567,
@@ -323,6 +323,96 @@
       "role": "verification",
       "sha256": "46d71b19e8ef20becb377743d91b13c5ecbdd75a28d413c7a7c189cfc62a4404",
       "source_blob": "6a81981620066eee659d897462fc966f92a1dc08"
+    },
+    {
+      "bytes": 154,
+      "mode": "100644",
+      "path": "visual_proof/Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a68fbae41fbc32e3ce7927223ef116c0f6fab0349e95c1c97954bf601c81389f",
+      "source_blob": "c5598817efe4bb181439f209b5d60717432bf6fa"
+    },
+    {
+      "bytes": 4240,
+      "mode": "100644",
+      "path": "visual_proof/build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "8643c28a728c513a581077f445d095e261acef88764b08aa6bdd61944a4c6536",
+      "source_blob": "172fdf5b90805c2b7c01d76200bf99405e4fba1d"
+    },
+    {
+      "bytes": 181126,
+      "mode": "100644",
+      "path": "visual_proof/guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "94cc023aa80cb7a6f8ac37b18207f2b53f408d1926b1bdcf183e9ee0964fd0a1",
+      "source_blob": "50a8b70127a4cbaf6d0f8a20ad1574861575f25c"
+    },
+    {
+      "bytes": 3984773,
+      "mode": "100644",
+      "path": "visual_proof/interactive.html",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "1c04f8c649dace0ba421076cfb63a0714502a0a9dc52a84a7ed7f93a68b269a6",
+      "source_blob": "7dbcf2c51c0e61fea82e4c3c654dac01d26dcade"
+    },
+    {
+      "bytes": 206270,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "1a3fdcf420b04babca4fa5a79c752da6a3f967f7722f6bbd88814309117dc17c",
+      "source_blob": "c9da6d7ca835ea55eac5c982b1a2e325c5c17221"
+    },
+    {
+      "bytes": 383515,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "4fe5909de2a44eb81c9cd85d935009e2409b377002daa7a8066f24f8260b2f01",
+      "source_blob": "bdf40f0db39a34e1e417c92eb58b4c3106071c91"
+    },
+    {
+      "bytes": 339115,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "d45ff65bdbd762956ade8ffeff9ac3bc47a7e30491e30c29e7b8d70e87d8c4e2",
+      "source_blob": "02afef2fb7a60544f4866a35c394f0b5c992060f"
+    },
+    {
+      "bytes": 384014,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "33fe4f2c3769c768a9e7e0f9c00c2a495d1f7cc851783125820a91a75c203b9a",
+      "source_blob": "4dc7203d513fc3d6d8af5c095995cb16c0632413"
+    },
+    {
+      "bytes": 375023,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "ce5b12ee03b42cfd14b273394de7e02aa511f740b8974220990300681fbe08fd",
+      "source_blob": "5a679a6b2a365456a1d4ff22d95d12800c9dbaf7"
+    },
+    {
+      "bytes": 832,
+      "mode": "100644",
+      "path": "visual_proof/tools.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bd1360a13a166d499d54d4beae399e68431013713efba5d67d1fc5a78b9cc48b",
+      "source_blob": "e25616e1e07081c50a78379f8e63e7ba5e5f149f"
     }
   ],
   "github": "tavisrudd/q13-passant-code",

@@ -2,7 +2,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21783970-blue.svg)](https://doi.org/10.5281/zenodo.21783970) · Originally published 2026-08-04 ([10.5281/zenodo.21783971](https://doi.org/10.5281/zenodo.21783971))
 
-[Read the paper (PDF).](passant_code_q13.pdf)
+[Read the paper (PDF).](passant_code_q13.pdf) · [Visual companion (PDF)](visual_proof/guide.pdf)
 
 Let C be a nonsingular conic in PG(2,13), and form the binary incidence code on
 its 78 internal points using the 78 passant lines.  The paper proves that this
@@ -26,6 +26,20 @@ The theorem is a standalone coding result, developed from the computational
 companion of *Reconstructing the Clebsch Code from Its Deep-Hole Syndrome
 Locus* ([`tavisrudd/clebsch-rigidity`](https://github.com/tavisrudd/clebsch-rigidity)).  Reading
 that paper is not needed here.
+
+## Visual companion
+
+Reconstructing the conic plane from pair counts of minimum codewords. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+
+[![Cover. Internal points and selected pairs in the conic plane over F₁₃.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
+
+[![Plate 1. The binary conic code on 78 internal points and passant lines.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
+
+[![Plate 2. Pair concurrences recover the polar-line relation.](visual_proof/pages/page-3.png)](visual_proof/guide.pdf)
+
+[![Plate 3. Parity of pair counts recovers the code while full counts recover geometry.](visual_proof/pages/page-4.png)](visual_proof/guide.pdf)
+
+[![Plate 4. The recovered symmetry group reconstructs the remaining plane points.](visual_proof/pages/page-5.png)](visual_proof/guide.pdf)
 
 ## Building and checking
 
