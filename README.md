@@ -29,7 +29,7 @@ that paper is not needed here.
 
 ## Visual companion
 
-Reconstructing the conic plane from pair counts of minimum codewords. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+Reconstructing the conic plane from pair counts of minimum codewords. Read the [print guide](visual_proof/guide.pdf).
 
 [![Cover. Internal points and selected pairs in the conic plane over F₁₃.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
