@@ -36,9 +36,8 @@ The arbitrary-word weight-ten profile terminal is
 ## Derived evidence programs
 
 Four programs here were copied from the computational companion of
-*Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus* (concept DOI
-[`10.5281/zenodo.21650878`](https://doi.org/10.5281/zenodo.21650878)) and then
-adapted:
+[*Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus*](https://github.com/tavisrudd/clebsch-rigidity)
+and then adapted:
 
 - `check_q13_tangent_code.py`, from that companion's q=13 tangent-code program;
 - `generate_weight_ten_profiles.py`, from its q=13 weight-ten profile
