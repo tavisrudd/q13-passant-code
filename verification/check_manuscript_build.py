@@ -69,8 +69,9 @@ def deterministic_environment() -> dict[str, str]:
 def check_evidence_hash() -> None:
     """Require the paper to print the hash of an evidence manifest that holds.
 
-    Files of the separately distributed formal package may be absent; every
-    listed file that is present must match its recorded hash.
+    The separately distributed formal package, and the shared Lean library it
+    builds against, may be absent; every listed file that is present must match
+    its recorded hash.
     """
     absent = []
     for record in json.loads(EVIDENCE_MANIFEST.read_text(encoding="utf-8"))["files"]:
@@ -79,7 +80,7 @@ def check_evidence_hash() -> None:
             fail(f"the evidence manifest lists a manuscript file: {name}")
         path = PAPER / name
         if not path.is_file():
-            if not name.startswith("lean-certificates/"):
+            if not name.startswith(("lean-certificates/", "../")):
                 fail(f"evidence file is missing: {name}")
             absent.append(name)
         elif hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:

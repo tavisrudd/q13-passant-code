@@ -1,5 +1,5 @@
 {
-  "content_sha256": "852bb25b5b87d9ed15628d8d2ae07948d6631800fffb2c73cce545a6fed240ae",
+  "content_sha256": "e95bf37e2cb2e42a9beab5f8501642570f9057d0ee2ba4633e31432d24683162",
   "excluded_path_count": 229,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -77,7 +77,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "becd0f8b1b4f44b9484ab2d985fbcc4646be4f3f86f91afa070eb5c055c7f765",
+      "sha256": "91e23f06289eddc77d3b9dfb2337541b9a4831c1713d6d77235520c1733f2271",
       "source_blob": null
     },
     {
@@ -153,13 +153,13 @@
       "source_blob": "deaddbbc35ca05482c6e7063ce746bb4a0f40d3b"
     },
     {
-      "bytes": 6381,
+      "bytes": 6433,
       "mode": "100644",
       "path": "verification/check_manuscript_build.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "43687fb979b8d4922bc4457491e9baaa4bb81460f52304b18519e2677534e465",
-      "source_blob": "b2af2b13bf952c0118b6058dad7013a517a4b990"
+      "sha256": "b2a5d52f49c1b87979d70c8d62c1c5731b688aa6f3ddcc14421222ed6605a9cf",
+      "source_blob": "8c48ddda3104f44c95253b189d4b232436051f44"
     },
     {
       "bytes": 26948,
