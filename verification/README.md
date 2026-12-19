@@ -33,6 +33,102 @@ The normalized transport terminals remain
 The arbitrary-word weight-ten profile terminal is
 `TavisRuddFiniteGeom.Papers.Q13PassantCode.SemanticGate.arbitrary_weightTen_profile_transport`.
 
+## What each claim rests on
+
+The human proof owns the reductions: tangent products produce the local
+weight-eight graph, line moments produce the two weight-ten shapes, conic
+pencils produce the toric words, weighted pairs produce the polarity rows, and
+the adjoint representation produces the ambient plane. Exact execution enters
+only after those reductions. The rows below are the parts of the main theorem
+(`thm:main`).
+
+| Claim                     | Proof mode                                                              | Exact boundary                                                                                                                                                                                                                       |
+| ------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| dimension 36              | published theorem; Lean theorem                                         | Madison–Wu gives the formula; exact elimination and semantic recovery maps prove rank 42 at q=13.                                                                                                                                    |
+| weight 8                  | human/classical reduction; exact PSD certificate; Lean implication      | Segre's lemma gives h=1; the saturated pencils and three cyclic 14-orbits give the 42-vertex graph. Exact Fourier traces and rational Schur elimination certify the rank-28 form; Lean proves the quadratic-form clique implication. |
+| weight 10                 | human moment proof; finite certificates; Lean transport                 | Incidence and pair counts give the line moment `eq:weight-ten-moment`; four D₁₄ and thirty-three D₂₈ representatives close the two shapes.                                                                                           |
+| minimum layer             | Lean native evaluation; trusted Python; human transport                 | Both executions exhaust the 56 fixed-point words; projective transitivity and the double count give all 364.                                                                                                                         |
+| minimum geometry          | human conic proof; finite certificate; Lean parity checks               | The toric families have a discriminant proof. One octahedral matching profile and the four stabilizers are checked in standard form.                                                                                                 |
+| pair reconstruction       | human polarity proof; finite certificate; Lean theorem                  | Pair counts and one common-neighbor count recover the scheme; color-eight neighborhoods recover the rows, and pair parity recovers the code.                                                                                         |
+| automorphism group        | human concurrence transport; Lean finite classification; trusted replay | Human transport makes every support automorphism preserve the six-valued scheme; the formal finite leaves identify its automorphisms with the 2184 projective maps, and Python independently replays the four-anchor test.           |
+| ambient plane             | human adjoint proof; finite certificate; Lean incidence gate            | The Sylow/involution rules are identified with trace polarity. Lean checks the 183-point plane axioms; the group-theoretic census is exact Python.                                                                                   |
+| hidden field and spanning | human algebra; finite certificate; Lean theorem                         | The irreducible cubic makes K ≅ 𝔽₈¹²; checked Gram scalars and a kernel-checked image argument prove that every orbit spans.                                                                                                         |
+
+"Lean theorem" means kernel-checked relative to its printed axioms. "Lean
+native evaluation" and "trusted Python" are executions. Native evaluation
+compiles and runs finite decision procedures rather than reducing them entirely
+in the kernel. Under Lean 4.32.0-rc1 the tracked `#print axioms` audit exposes
+each such use as a declaration-local axiom; the symbolic transport theorems
+remain kernel-checked relative to those finite leaves. Hash checks identify the
+executed sources and outputs but do not turn either execution into a
+kernel-checked certificate, and no finite leaf in the table is described that
+way.
+
+The formal scope retains three explicit human transports:
+
+1. projective transitivity and double counting carry the fixed-point exhaustion
+   to all 364 minimum words;
+2. weighted-pair equivariance carries support automorphisms to the
+   polar-relation scheme;
+3. the adjoint trace model identifies the abstract Sylow/involution incidence
+   with the conic polarity.
+
+Segre's lemma of tangents is the cited classical input to the weight-eight
+transport.
+
+## Replay
+
+From the repository root, `make evidence` runs `verification/verify_evidence.py`.
+It checks the byte counts and SHA-256 hashes in `evidence_manifest.json`, then
+runs every program, and ends with `Paper-IV q=13 evidence: PASS`. `make check`
+does the same and then builds the warning-free PDF. All arithmetic is exact and
+deterministic. The Python evidence uses only the standard library, the
+manuscript build uses a Nix-pinned TeX environment, and the formal package a
+Nix-pinned Lean environment.
+
+The formal package is not part of this release. Without it, the verifier skips
+the manifest entries and commands that belong to it and prints how many it
+skipped.
+
+There are separate evidence artifacts and replay records for the theta matrix,
+moment–stabilizer leaves, weighted-pair reconstruction, toric–octahedral
+geometry, ambient plane and hidden operator field. The earlier clique and
+syndrome programs remain as independent checks and are not used by the proof.
+The minimum-word exhaustion and four-anchor rigidity retain their original
+exact replays.
+
+The paper prints the SHA-256 of `evidence_manifest.json`. The manifest lists
+this file, the claim map, the programs, the certificates and the pins of the
+formal package. It does not list the manuscript, its PDF or the manuscript
+build check.
+
+## Formal declarations
+
+The shared Lean library formalizes the normalized conic and incidence code, the
+theta inequality, moment compression, the pair-neighborhood interface, the
+pencil discriminant identity and hidden-cubic cancellation. The paper-owned
+package checks pair-only recovery, unary constancy, the three toric parities,
+the hidden cubic on the relation-operator image, and both projective-plane
+uniqueness axioms on the normalized 183-point model.
+
+The terminals of the paper-owned aggregate namespace
+`PassantCodeQ13.Gates.Main` are
+
+- `incidenceRankAndCodeDimension`
+- `fixedPointWeightTwelveExhaustion`
+- `minimumOrbitsSpanRhoZeroKernel`
+- `ellipticSchemeAutomorphismsAreProjective`
+- `pairOnlyReconstruction`
+- `toricMinimumSupports`
+- `hiddenFieldCubicOnImage`
+- `ambientPlaneIncidence`
+
+The terminals of the shared low-weight namespace
+`TavisRuddFiniteGeom.Papers.Q13PassantCode.SemanticGate` are
+
+- `weightEight_semantic_transport`
+- `arbitrary_weightTen_profile_transport`
+
 ## Derived evidence programs
 
 Four programs here were copied from the computational companion of
@@ -56,11 +152,7 @@ The current paper-local entry points are:
 
 - `generate_weight_ten_profiles.py --check` for the canonical certificate;
 - `replay_weight_ten_profiles.py` for the independent dynamic program; and
-- `check_q13_tangent_code.py` for the full exact replay.
-
-Inside the separately distributed formal package,
-`generate_rank_transport.py --check` regenerates, byte-identically, the
-recovery and expansion masks used by the semantic rank theorem.
+- `check_q13_tangent_code.py` for the full exact replay;
 - `verify_weight_eight_theta.py --check weight_eight_theta.json` for the exact rank-28 PSD and
   equality-kernel certificate;
 - `verify_weight_ten_moment.py --check weight_ten_moment.json` for the global moment and two
@@ -72,7 +164,11 @@ recovery and expansion masks used by the semantic rank theorem.
 - `verify_ambient_plane.py --check ambient_plane.json` for the Sylow/involution plane; and
 - `verify_hidden_field.py --check hidden_field.json` for the compact operator-field theorem.
 
-Run all three together, after checking the manifest hashes and byte counts,
+Inside the separately distributed formal package,
+`generate_rank_transport.py --check` regenerates, byte-identically, the
+recovery and expansion masks used by the semantic rank theorem.
+
+Run them all together, after checking the manifest hashes and byte counts,
 with `python3 verify_evidence.py`.
 
 ## Lean release layout

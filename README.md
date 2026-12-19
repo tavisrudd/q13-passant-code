@@ -86,8 +86,8 @@ which claims rest on exact execution rather than on a proof.
 
 The Lean development is deposited separately and is not part of this version.
 The current release intentionally excludes the formal companion; a future
-version will add it. Until then, the trust table in the
-manuscript is the authority on which claims are kernel-checked Lean theorems,
+version will add it. Until then, the table in
+`verification/README.md` records which claims are kernel-checked Lean theorems,
 compiled-evaluation leaves, exact executions, or explicit human transports.
 
 ## Clebsch: Rigidity from Sparse Shadows

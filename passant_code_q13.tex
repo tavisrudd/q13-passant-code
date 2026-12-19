@@ -988,141 +988,23 @@ is asserted.
 
 \appendix
 \section{Proof and verification boundary}
+\label{app:verification}
 
-The human proof owns the reductions: tangent products produce the local
-weight-eight graph, line moments produce the two weight-ten shapes, conic
-pencils produce the toric words, weighted pairs produce the polarity rows,
-and the adjoint representation produces the ambient plane.  Exact execution
-enters only after those reductions.
-
-The accompanying \nolinkurl{verification/} directory contains separate
-evidence artifacts and replay records for the theta matrix,
-moment--stabilizer leaves,
-weighted-pair reconstruction, toric--octahedral geometry, ambient plane, and
-hidden operator field.  The earlier clique and syndrome programs remain as
-independent checks but are not theorem-facing proof leaves.  The minimum-word
-exhaustion and four-anchor rigidity retain their original exact replays.
-The entry point \nolinkurl{verify_evidence.py} checks byte counts and SHA-256
-hashes before running every program.  All arithmetic is exact and
-deterministic.
-From the paper root, the public command
+Theorem~\ref{thm:main} uses exact computation for the weight-eight form, the
+weight-ten cases, the minimum words through one point, the octahedral family,
+the pair counts, the operator identities and ranks, and the four-anchor test.
+These are trusted Python runs, not kernel-checked proofs.  A partial Lean
+formalization, not included in this release, relies in part on native
+evaluation.  It does not cover the passage from one point to all \(364\) words,
+from support automorphisms to scheme automorphisms, or from Sylow subgroups and
+involutions to the conic polarity.  The file \nolinkurl{verification/README.md} in the
+\href{https://github.com/tavisrudd/q13-passant-code}{paper repository} gives
+the evidence for each claim, and \texttt{make evidence} replays the
+computations.  The evidence files are listed in
+\nolinkurl{verification/evidence_manifest.json}, whose SHA-256 is
 \begin{center}
-\small\texttt{make check}
+\small\texttt{afad7e722ed2be930ec313474986fa04b294792a463c632943c9c7811d800e7d}.
 \end{center}
-ends with \texttt{Paper-IV q=13 evidence: PASS} and then builds the
-warning-free PDF.  The exact programs are described in
-\nolinkurl{verification/README.md}; the formal package is distributed
-separately and carries its own README.  The Python evidence uses only the
-standard library, the manuscript build uses a Nix-pinned \TeX\ environment,
-and the formal package a Nix-pinned Lean environment.
-
-The shared Lean library formalizes the normalized conic and incidence code,
-the theta inequality, moment compression, pair-neighborhood interface,
-pencil discriminant identity, and hidden-cubic cancellation.  The
-paper-owned package checks pair-only recovery, unary constancy, the three
-toric parities, the hidden cubic on the relation-operator image, and both
-projective-plane uniqueness axioms on the normalized \(183\)-point model.
-Table~\ref{tab:trust} records the remaining division of proof.
-
-\clearpage
-\begin{table}[!ht]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}
-  >{\raggedright\arraybackslash}p{0.24\textwidth}
-  >{\raggedright\arraybackslash}p{0.49\textwidth}@{}}
-\toprule
-claim & proof mode & exact boundary\\
-\midrule
-dimension \(36\)
-& published theorem; Lean theorem
-& Madison--Wu gives the formula; exact elimination and semantic recovery maps
-  prove rank \(42\) at \(q=13\).\\
-weight \(8\)
-& human/classical reduction; exact PSD certificate; Lean implication
-& Segre's lemma gives \(h=1\); the saturated pencils and three cyclic
-  14-orbits give the 42-vertex graph.  Exact Fourier traces and rational
-  Schur elimination certify the rank-28 form; Lean proves the quadratic-form
-  clique implication.\\
-weight \(10\)
-& human moment proof; finite certificates; Lean transport
-& Incidence and pair counts give \eqref{eq:weight-ten-moment}; four
-  \(D_{14}\) and thirty-three \(D_{28}\) representatives close the two
-  shapes.\\
-minimum layer
-& Lean native evaluation; trusted Python; human transport
-& Both executions exhaust the \(56\) fixed-point words; projective
-  transitivity and the double count give all \(364\).\\
-minimum geometry
-& human conic proof; finite certificate; Lean parity checks
-& The toric families have a discriminant proof.  One octahedral matching
-  profile and the four stabilizers are checked in standard form.\\
-pair reconstruction
-& human polarity proof; finite certificate; Lean theorem
-& Pair counts and one common-neighbor count recover the scheme; color-eight
-  neighborhoods recover the rows, and pair parity recovers the code.\\
-automorphism group
-& human concurrence transport; Lean finite classification; trusted replay
-& Human transport makes every support automorphism preserve the six-valued
-  scheme; the formal finite leaves identify its automorphisms with the 2184
-  projective maps, and Python independently replays the four-anchor test.\\
-ambient plane
-& human adjoint proof; finite certificate; Lean incidence gate
-& The Sylow/involution rules are identified with trace polarity.  Lean checks
-  the 183-point plane axioms; the group-theoretic census is exact Python.\\
-hidden field and spanning
-& human algebra; finite certificate; Lean theorem
-& The irreducible cubic makes \(K\cong\F_8^{12}\); checked Gram scalars and a
-  kernel-checked image argument prove that every orbit spans.\\
-\bottomrule
-\end{tabular}
-\caption{Proof modes and trust boundaries for Theorem~\ref{thm:main}.}
-\label{tab:trust}
-\end{table}
-
-\Needspace{15\baselineskip}
-The paper-owned aggregate namespace is
-\nolinkurl{PassantCodeQ13.Gates.Main}; its terminals are
-\begin{flushleft}
-\small
-\nolinkurl{incidenceRankAndCodeDimension}\\
-\nolinkurl{fixedPointWeightTwelveExhaustion}\\
-\nolinkurl{minimumOrbitsSpanRhoZeroKernel}\\
-\nolinkurl{ellipticSchemeAutomorphismsAreProjective}\\
-\nolinkurl{pairOnlyReconstruction}\\
-\nolinkurl{toricMinimumSupports}\\
-\nolinkurl{hiddenFieldCubicOnImage}\\
-\nolinkurl{ambientPlaneIncidence}.
-\end{flushleft}
-The shared low-weight namespace
-\begin{flushleft}
-\small
-\nolinkurl{TavisRuddFiniteGeom.Papers.Q13PassantCode.SemanticGate}
-\end{flushleft}
-has terminals
-\begin{flushleft}
-\small
-\nolinkurl{weightEight_semantic_transport}\\
-\nolinkurl{arbitrary_weightTen_profile_transport}.
-\end{flushleft}
-
-Native evaluation compiles and runs finite decision procedures rather than
-reducing them entirely in the kernel.  Under Lean \(4.32.0\)-rc1, the
-tracked \texttt{\#print axioms} audit therefore exposes each such use as a
-declaration-local axiom; the symbolic transport theorems remain
-kernel-checked relative to those finite leaves.
-Thus ``Lean theorem'' in Table~\ref{tab:trust} means kernel-checked relative
-to its printed axioms, whereas ``Lean native evaluation'' and ``trusted
-Python'' are executions.  Hash checks identify the executed sources and
-outputs but do not turn either execution into a kernel-checked certificate;
-no finite leaf in the table is described that way.
-The formal scope retains three explicit human transports.  Projective
-transitivity and double counting carry the fixed-point exhaustion to all
-\(364\) minimum words.  Weighted-pair equivariance carries support
-automorphisms to the polar-relation scheme.  The adjoint trace model
-identifies the abstract Sylow/involution incidence with the conic polarity.
-Segre's lemma of tangents remains the cited classical input to the
-weight-eight transport.
 
 \section*{AI assistance disclosure}
 

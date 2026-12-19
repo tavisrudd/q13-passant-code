@@ -233,6 +233,54 @@
       "bytes": 286997,
       "sha256": "dc6134d95673be20ea5dc452883bedb10d23ca922bafcf158d61470e5b987d77",
       "role": "paper-owned sparse-shadow export of all 3003 pair concurrences and the generating coordinate action"
+    },
+    {
+      "paper_iv_path": "verification/README.md",
+      "bytes": 19946,
+      "sha256": "214de9e85c500b1685e9a98b251bf93ddae1eeb5ae60e653633cfab412c461c6",
+      "role": "verification guide: claims, proof modes, formal declarations, replay"
+    },
+    {
+      "paper_iv_path": "verification/claim_map.json",
+      "bytes": 6452,
+      "sha256": "abb6c59f1cad3af57d6121464b3c423e5ead7bf36c4dddf8cfaf34a225e2c508",
+      "role": "claim-by-claim record of proof modes and Lean boundaries"
+    },
+    {
+      "paper_iv_path": "verification/verify_evidence.py",
+      "bytes": 2369,
+      "sha256": "70d5a202474b941709fe16561f4de94677034176426b8de05f24388e6026e6c6",
+      "role": "entry point that checks this manifest and runs every replay"
+    },
+    {
+      "paper_iv_path": "lean-certificates/lean-toolchain",
+      "bytes": 29,
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+      "role": "pin of the formal package: Lean toolchain"
+    },
+    {
+      "paper_iv_path": "lean-certificates/lakefile.toml",
+      "bytes": 166,
+      "sha256": "97d95cc86bc3b3d40bbae3399df172e9eb5db48fddc58789ff07a643618f2fd1",
+      "role": "pin of the formal package: build configuration"
+    },
+    {
+      "paper_iv_path": "lean-certificates/lake-manifest.json",
+      "bytes": 3362,
+      "sha256": "b1812b799e9d05a4e8f8909e87305f7116c26f137f506bde2e3ca59c137925b8",
+      "role": "pin of the formal package: dependency revisions"
+    },
+    {
+      "paper_iv_path": "lean-certificates/flake.nix",
+      "bytes": 796,
+      "sha256": "19c90879eb88092c019a9e49d4c257275e232a3d8fb031f6a992541a9d58d45c",
+      "role": "pin of the formal package: environment"
+    },
+    {
+      "paper_iv_path": "lean-certificates/flake.lock",
+      "bytes": 567,
+      "sha256": "d09429301f88f348b7cbe8de2356bf024efa15063585c21c558afb515c3e77f5",
+      "role": "pin of the formal package: environment revisions"
     }
   ],
   "commands": [

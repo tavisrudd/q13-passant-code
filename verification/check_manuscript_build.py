@@ -29,6 +29,8 @@ subset tags, so a toolchain change moves the bytes even with the epoch pinned.
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import os
 import re
 import shutil
@@ -40,7 +42,8 @@ from pathlib import Path
 PAPER = Path(__file__).resolve().parents[1]
 SOURCE = "passant_code_q13.tex"
 TRACKED_PDF = PAPER / "passant_code_q13.pdf"
-EXPECTED_PAGES = 16
+EVIDENCE_MANIFEST = PAPER / "verification" / "evidence_manifest.json"
+EXPECTED_PAGES = 14
 # 2026-01-01T00:00:00Z. Fixed so that independent builds of one source agree.
 DETERMINISTIC_EPOCH = "1767225600"
 
@@ -61,6 +64,33 @@ def deterministic_environment() -> dict[str, str]:
     environment["SOURCE_DATE_EPOCH"] = DETERMINISTIC_EPOCH
     environment["FORCE_SOURCE_DATE"] = "1"
     return environment
+
+
+def check_evidence_hash() -> None:
+    """Require the paper to print the hash of an evidence manifest that holds.
+
+    Files of the separately distributed formal package may be absent; every
+    listed file that is present must match its recorded hash.
+    """
+    absent = []
+    for record in json.loads(EVIDENCE_MANIFEST.read_text(encoding="utf-8"))["files"]:
+        name = record["paper_iv_path"]
+        if Path(name).suffix in {".tex", ".pdf", ".bib"}:
+            fail(f"the evidence manifest lists a manuscript file: {name}")
+        path = PAPER / name
+        if not path.is_file():
+            if not name.startswith("lean-certificates/"):
+                fail(f"evidence file is missing: {name}")
+            absent.append(name)
+        elif hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:
+            fail(f"{name} differs from the evidence manifest")
+    expected = hashlib.sha256(EVIDENCE_MANIFEST.read_bytes()).hexdigest()
+    text = (PAPER / SOURCE).read_text(encoding="utf-8")
+    printed = re.findall(r"\\texttt\{([0-9a-f]{64})\}", text)
+    if printed != [expected]:
+        fail(f"the paper prints {printed}, but the evidence manifest is {expected}")
+    if absent:
+        print(f"evidence manifest: {len(absent)} formal-package files not in this checkout")
 
 
 def build_pdf(build_root: Path) -> bytes:
@@ -112,6 +142,7 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    check_evidence_hash()
     with tempfile.TemporaryDirectory(prefix="q13-passant-code-build-") as scratch:
         rebuilt = build_pdf(Path(scratch))
 
