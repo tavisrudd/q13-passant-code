@@ -28,6 +28,7 @@
 \newcommand{\Aut}{\operatorname{Aut}}
 \newcommand{\cC}{\mathcal C}
 \newcommand{\supp}{\operatorname{supp}}
+\input{reader-annotations}
 
 \title{Reconstructing $\PG(2,13)$, Its Conic, and Polarity\\
 from the Minimum Words of a Binary Conic Code}
@@ -72,7 +73,7 @@ elliptic association scheme; polarity; automorphism group.
 \noindent\textbf{2020 Mathematics Subject Classification.} 94B05, 51E20,
 05B25, 05E30.
 
-\section{Introduction and statement}
+\section{Introduction and statement}\label{sec:introduction}
 
 We ask how little of an incidence code is needed to reconstruct the geometry
 that produced it.  This is a fixed-field inverse problem: starting from the
@@ -105,6 +106,10 @@ be the minimum-support hypergraph on the unlabeled coordinate set of \(K\).
 
 \begin{theorem}[Minimum words recover the conic plane]
 \label{thm:main}
+\uses{app:verification}
+\ReaderCites{BallLavrauw2019,DromsMellingerMeyer2006,MadisonWu2012,
+  MaLiuTian2024,HollmannXiang2006,HollmannThesis1982,Tranchida2024}
+\ReaderPlate{3}
 The code \(K\) has parameters \([78,36,12]_2\) and exactly \(364\)
 minimum words.  Under \(\PGL(2,13)\), those words form four orbits of
 size \(91\).  One is an octahedral homogeneous space with stabilizer
@@ -136,6 +141,10 @@ projective frame, a field labeling, or an equation for the conic.  Such a
 choice is necessarily noncanonical: the \(2184\) ordered triples of distinct
 conic points form a torsor for \(\PGL(2,13)\).
 
+\ReaderFigure{Map of the proof.  Weights eight and ten are excluded separately,
+  so the distance is twelve.  The minimum supports give weighted pairs, which
+  recover the code on one side and the field action and group on the other.
+  Both lead to the ambient plane, conic and polarity.}
 \medskip
 \noindent\textbf{Proof and reading map.}
 \begin{center}
@@ -224,6 +233,7 @@ recovers these established ambient structures.
 
 \section{Distance twelve}
 \label{sec:distance}
+\ReaderPartOf{thm:main}
 
 We use the model \(\cC:XZ-Y^2=0\).  Every row and column of \(M\) has
 weight seven, and conic polarity identifies the two index sets.  The
@@ -236,7 +246,7 @@ each of the seven passants through \(P\) contains a second support point.
 Those seven points are distinct.  Thus every nonzero word has weight at
 least eight.
 
-\subsection{The tangent obstruction in weight eight}
+\subsection{The tangent obstruction in weight eight}\label{sec:tangent-weight-eight}
 
 The mechanism has two steps.  A saturated passant pencil turns a hypothetical
 weight-eight support into a seven-clique in a local graph; a
@@ -323,6 +333,7 @@ The lower blocks are the transposes.  Comparison with the six difference
 sets shows that \(C\) has diagonal \(40\) and entry \(-10\) on every edge
 of the local graph.
 
+\ReaderScope{par:psd-certificate}{the positive semidefinite certificate}
 The matrix is positive semidefinite.  Exact cyclic Fourier traces and Newton
 identities give
 \[
@@ -343,6 +354,8 @@ negative eigenvalue; the displayed factorization also gives rank \(28\).
 An independent rational Schur elimination gives the same twenty-eight
 positive pivots.
 
+\ReaderScopeEnd
+\ReaderScope{par:clique-bound}{the clique bound}
 If \(v\) is the characteristic vector of a clique of size \(c>0\), then
 \[
  0\le v^{\mathsf T}Cv
@@ -359,7 +372,9 @@ solving the resulting \(0\)--\(1\) constraints in that basis gives precisely
 the fourteen translates.  In particular the seven-clique required by a
 weight-eight word cannot occur.
 
-\subsection{The two weight-ten profiles}
+\ReaderScopeEnd
+
+\subsection{The two weight-ten profiles}\label{sec:weight-ten}
 
 Here the conceptual step is the line moment, which reduces every possible
 support to two geometric shapes.  The stabilizer calculations that follow
@@ -447,6 +462,7 @@ Therefore \(d(K)=12\).
 
 \section{Minimum geometry and weighted pairs}
 \label{sec:minimum-geometry}
+\ReaderPartOf{thm:main}
 
 Fixed-point exhaustion first proves that there are \(364\) minimum supports in
 four orbits; the domain-size ledger may be skipped on a first reading.  The
@@ -489,6 +505,8 @@ representatives.
 
 \subsection{One octahedral and three toric families}
 \label{sec:minimum-families}
+\ReaderPartOf{thm:main}
+\ReaderPlate{1}
 
 Parametrize the conic by \((t^2:t:1)\), with its usual point at infinity.
 An internal point \(P=(x:y:z)\) defines the fixed-point-free involution
@@ -547,6 +565,9 @@ exhaustion above.
 
 \subsection{Exact arity-two reconstruction}
 \label{sec:pair-reconstruction}
+\ReaderPartOf{thm:main}
+\uses{sec:minimum-families}
+\ReaderPlate{2}
 
 We now forget how the supports were constructed and retain only their weighted
 pair graph.  From that graph alone we recover first the six elliptic relations,
@@ -652,6 +673,10 @@ the ground field.
 
 \section{The hidden field, spanning, and automorphisms}
 \label{sec:hidden-field}
+\ReaderPartOf{thm:main}
+\uses{sec:pair-reconstruction}
+\ReaderCites{MadisonWu2012}
+\ReaderFocus{prop:hidden-field}
 
 The recovered pair coloring now becomes an operator algebra.  Its binary
 action projects onto \(K\), the single operator \(A_9\) supplies the scalar
@@ -685,6 +710,7 @@ Transitivity on each ordered relation makes those nine representative rows
 the full matrix identities.  Reducing modulo two gives
 \begin{equation}
 \label{eq:scheme}
+\uses{sec:pair-reconstruction}
 \begin{split}
  A_0^2&=I+A_9+A_{10}+A_{12},\\
  A_0A_r&=0\quad(r=9,10,12),\qquad A_0A_1=A_3,\qquad A_0A_3=A_1,\\
@@ -746,6 +772,8 @@ basis elements, this proves that the image of the whole binary Bose--Mesner
 algebra is exactly \(\F_2[B]\cong\F_8\).  This is an operator-field structure
 on the binary code, not a relabeling as a length-26 code over \(\F_8\).
 
+\proves{prop:hidden-field}
+\uses{eq:scheme}
 The module statement in the introduction follows by descent.  By
 Madison--Wu~\cite[Theorem~5.1(i)]{MadisonWu2012}, over
 \(\overline{\F_2}\) the code is the direct sum of three non-isomorphic simple
@@ -839,6 +867,9 @@ coincide.
 
 \section{Recovery of the ambient conic plane}
 \label{sec:ambient-plane}
+\ReaderPartOf{thm:main}
+\uses{sec:minimum-geometry,sec:hidden-field}
+\ReaderPlate{4}
 
 The last change of language recovers the plane from its internal-point scheme.
 The fourteen Sylow subgroups become the conic points, the involutions become
@@ -903,7 +934,10 @@ Section~\ref{sec:hidden-field} reconstructed their full automorphism group
 \(G\).  Hence the whole marked plane is reconstructed at arity two.  This
 completes the proof of Theorem~\ref{thm:main}.
 
-\section{Conclusion}
+\proves{thm:main}
+\uses{prop:hidden-field,eq:weight-ten-moment,eq:scheme}
+
+\section{Conclusion}\label{sec:conclusion}
 
 The minimum words retain the geometry that row reduction forgets.  Their
 weighted pairs recover the parity checks and code, then the elliptic scheme,
@@ -989,6 +1023,7 @@ is asserted.
 \appendix
 \section{Proof and verification boundary}
 \label{app:verification}
+\ReaderFormerly{sec:boundary,tab:trust}
 
 Theorem~\ref{thm:main} uses exact computation for the weight-eight form, the
 weight-ten cases, the minimum words through one point, the octahedral family,

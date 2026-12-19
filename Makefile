@@ -24,6 +24,8 @@ evidence:
 passant_code_q13.pdf: $(SOURCE)
 	$(LATEXMK) $(LATEXMK_FLAGS) $(SOURCE)
 
+passant_code_q13.pdf: reader-annotations.tex
+
 manuscript:
 	$(TEXSHELL) python3 verification/check_manuscript_build.py
 

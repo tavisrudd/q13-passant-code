@@ -41,6 +41,7 @@ from pathlib import Path
 
 PAPER = Path(__file__).resolve().parents[1]
 SOURCE = "passant_code_q13.tex"
+ANNOTATIONS = "reader-annotations.tex"
 TRACKED_PDF = PAPER / "passant_code_q13.pdf"
 EVIDENCE_MANIFEST = PAPER / "verification" / "evidence_manifest.json"
 EXPECTED_PAGES = 14
@@ -96,7 +97,8 @@ def check_evidence_hash() -> None:
 
 def build_pdf(build_root: Path) -> bytes:
     """Build the manuscript from a clean copy of the tracked source."""
-    shutil.copy2(PAPER / SOURCE, build_root / SOURCE)
+    for name in (SOURCE, ANNOTATIONS):
+        shutil.copy2(PAPER / name, build_root / name)
     for extra in PAPER.glob("*.bib"):
         shutil.copy2(extra, build_root / extra.name)
 

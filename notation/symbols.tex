@@ -7,35 +7,35 @@
   {Binary conic code}
   {Binary linear code of length 78}
   {The binary nullspace of the passant-by-internal incidence matrix of a nonsingular conic in $\PG(2,13)$.}
-  {It has parameters $[78,36,12]_2$ and exactly 364 minimum words.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{paper-start}{\PG}
   {Projective plane}
   {Finite projective plane}
   {$\PG(2,13)$ is the projective plane over the field with 13 elements. The theorem reconstructs its 183 points and lines.}
-  {Only $q=13$ is treated. The paper gives no uniform formula in $q$.}
+  {}
   {thm:main}
 
 \ReaderSymbol{paper-start}{\PGL}
   {Projective linear group}
   {Group}
   {$\PGL(2,13)$ is the stabilizer of the conic. It permutes the 78 internal points through its symmetric-square action.}
-  {The action on the 78 coordinates is not the natural action on the fourteen points of the conic.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{paper-start}{\F_8}
   {Operator field}
   {Field with eight elements}
   {The binary relation algebra acts on $K$ through this field, which makes $K$ twelve-dimensional over it.}
-  {It is a field of operators on the binary code, not an alphabet of a code of length 26.}
+  {}
   {prop:hidden-field}
 
 \ReaderSymbol{paper-start}{q}
   {Field size}
   {Prime power}
   {The size of the field over which the plane and conic are taken.}
-  {Here $q=13$. The theorem is intentionally specific to this value.}
+  {}
   {sec:introduction}
 
 % ---------------------------------------------------------------- 1 Introduction and statement
@@ -49,147 +49,147 @@
   {Fixed conic}
   {Nonsingular conic}
   {A nonsingular conic in $\PG(2,13)$. A line is passant when it is disjoint from $\cC(\F_{13})$.}
-  {Section 2 works in the model $XZ-Y^2=0$.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\F_{13}}
   {Field of order 13}
   {Finite field}
   {The field of coordinates. Its points on the conic are the fourteen points of $\cC(\F_{13})$.}
-  {The superscript $\times$ in a later section marks its nonzero elements.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\F_2}
   {Binary field}
   {Field with two elements}
   {The field over which $M$ and $K$ are taken.}
-  {The algebraic closure is written separately.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\overline{\F_2}}
   {Algebraic closure of the binary field}
   {Field}
   {Over this field the code splits into three simple constituents, according to the module theorem the paper cites.}
-  {Used only for the descent to the binary module.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{M}
   {Passant incidence matrix}
   {Binary matrix, 78 by 78}
   {The incidence matrix of the 78 internal points against the 78 passant lines. Conic polarity identifies the two index sets.}
-  {Each row and column has weight seven.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{G_0}
   {Conic stabilizer}
   {Group}
   {$G_0=\PGL(2,13)$ in its natural action on the conic.}
-  {Automorphisms of $K$ are coordinate permutations, which is the symmetric-square action.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\mathcal H}
   {Minimum-support hypergraph}
   {Hypergraph}
   {The supports of the minimum words of $K$, on the unlabeled coordinate set of $K$.}
-  {Its weighted 2-section is the only input to the reconstruction.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\supp}
   {Support}
   {Set of coordinates}
   {The support of a codeword is the set of coordinates where it is nonzero.}
-  {A minimum support is the support of a word of weight 12.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{\operatorname{wt}}
   {Weight}
   {Hamming weight}
   {The number of nonzero coordinates of a word.}
-  {Minimum words are those of weight 12.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{c}
   {Codeword}
   {Element of $K$}
   {A word of $K$, whose support is a member of $\mathcal H$ when its weight is 12.}
-  {The same letter also names the pair count $c(P,Q)$.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{c(P,Q)}
   {Pair concurrence}
   {Integer function of two points}
   {The number of minimum supports that contain both $P$ and $Q$.}
-  {Concurrence 8 picks out the polar line, and the parity of the count gives $R_{\mathcal H}$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:introduction}{P}
   {Internal point}
   {Point of the plane}
   {A coordinate of the code: one of the 78 internal points, which conic polarity matches with the 78 passant lines.}
-  {In coordinates $\Delta(P)$ is a nonsquare, as in Section 3.2.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{Q}
   {Second internal point}
   {Point of the plane}
   {A second internal point, paired with $P$ in the pair counts.}
-  {Distinct from $P$ when a pair count is taken.}
+  {}
   {sec:introduction}
 
 \ReaderSymbol{sec:introduction}{R_{\mathcal H}}
   {Pair-parity matrix}
   {Binary symmetric matrix}
   {The matrix with off-diagonal entries $c(P,Q)$ modulo 2 and zero diagonal.}
-  {Its image is $K$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:introduction}{S_4}
   {Octahedral stabilizer}
   {Symmetric group on four letters}
   {The stabilizer of a support in the octahedral family of minimum words.}
-  {The three other families have stabilizer $D_{24}$.}
+  {}
   {thm:main}
 
 \ReaderSymbol{sec:introduction}{D_{24}}
   {Dihedral stabilizer}
   {Dihedral group of order 24}
   {The stabilizer of a support in each chord-indexed punctured conic.}
-  {The octahedral family has stabilizer $S_4$.}
+  {}
   {thm:main}
 
 \ReaderSymbol{sec:introduction}{\Aut}
   {Automorphism group}
   {Group of coordinate permutations}
   {The coordinate permutations that preserve the indicated code or minimum-support system.}
-  {Both $\Aut(K)$ and $\Aut(\mathcal H)$ equal $\PGL(2,13)$.}
+  {}
   {thm:main}
 
 \ReaderSymbol{sec:introduction}{d}
   {Minimum distance}
   {Integer}
   {The minimum weight of a nonzero word of $K$.}
-  {The cited general bounds give $8\le d\le12$. The paper proves $d=12$.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:introduction}{\operatorname{PSL}}
   {Projective special linear group}
   {Group}
   {$\operatorname{PSL}(2,13)$ is the group in the cited module theorem, whose simple modules are twelve-dimensional.}
-  {It is used only for the descent from the algebraic closure.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:introduction}{\alpha}
   {Eigenvalue}
   {Root of a cubic}
   {The three eigenvalues $\alpha,\alpha^2,\alpha^4$ of $A_9$ mark the three constituents.}
-  {Its identification is canonical only up to Frobenius.}
+  {}
   {prop:hidden-field}
 
 \ReaderSymbol{sec:introduction}{A_9}
   {Relation operator}
   {Adjacency matrix}
   {The adjacency matrix of the relation $\rho=9$ of the elliptic scheme.}
-  {Its eigenvalues over the closure are $\alpha,\alpha^2,\alpha^4$.}
+  {}
   {sec:pair-reconstruction}
 
 % ---------------------------------------------------------------- 2 Distance twelve
@@ -201,28 +201,28 @@
   {Internal point}
   {Point of the plane}
   {A support point, or a point on which a passant pencil is taken.}
-  {There are seven passants through each internal point.}
+  {}
   {sec:distance}
 
 \ReaderSymbol{sec:distance}{X}
   {Homogeneous coordinate}
   {Coordinate of the plane}
   {The conic model is $XZ-Y^2=0$. The tangent product $T_P(X)$ is evaluated at a coordinate vector $X$.}
-  {Used with $Y$ and $Z$ for the first, second and third coordinates.}
+  {}
   {sec:distance}
 
 \ReaderSymbol{sec:distance}{Y}
   {Homogeneous coordinate}
   {Coordinate of the plane}
   {The second coordinate in the model $XZ-Y^2=0$.}
-  {Used with $X$ and $Z$.}
+  {}
   {sec:distance}
 
 \ReaderSymbol{sec:distance}{Z}
   {Homogeneous coordinate}
   {Coordinate of the plane}
   {The third coordinate in the model $XZ-Y^2=0$.}
-  {Used with $X$ and $Y$.}
+  {}
   {sec:distance}
 
 % ---- 2.1 The tangent obstruction in weight eight
@@ -230,28 +230,28 @@
   {Support point}
   {Internal point}
   {A second point of the hypothetical weight-eight support.}
-  {The join $QR$ names the line through two support points.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{R}
   {Support point}
   {Internal point}
   {A third point of the hypothetical weight-eight support.}
-  {A triple of support points is pairwise passant.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{\ell}
   {Secant line}
   {Line of the plane}
   {A secant to the conic through $P$. In the tangent product $\ell(X)$ is its chosen linear equation.}
-  {Rescaling an equation does not change $h$.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{T_P}
   {Tangent product}
   {Product of linear forms}
   {The product of the chosen linear equations of the secants through $P$. In the saturated pencil these are the combinatorial tangents at $P$.}
-  {The product depends on the choice of equations, but $h$ does not.}
+  {}
   {sec:tangent-weight-eight}
 \ReaderAlias{sec:tangent-weight-eight}{T_P}{T_Q,T_R}
 
@@ -259,70 +259,70 @@
   {Tangent-product quotient}
   {Function of a pairwise-passant triple}
   {The cyclic quotient of tangent products. Segre's lemma gives $h(P,Q,R)=1$ for every triple of the support.}
-  {Reversing the cycle inverts the quotient.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{t}
   {Segre parameter}
   {Integer}
   {The integer $13+3-1-8=7$ in the cited lemma. It fixes the sign $(-1)^{t+1}=+1$.}
-  {The letter names a different quantity in the positive semidefinite passage below.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{x}
   {Coordinate}
   {Element of $\F_{13}$}
   {The first coordinate of a point $(x:y:z)$ on which the map $\gamma$ acts.}
-  {Inside the characteristic polynomial it is the polynomial variable.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{y}
   {Coordinate}
   {Element of $\F_{13}$}
   {The second coordinate of a point $(x:y:z)$.}
-  {Used with $x$ and $z$.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{z}
   {Coordinate}
   {Element of $\F_{13}$}
   {The third coordinate of a point $(x:y:z)$.}
-  {Used with $x$ and $y$.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{\gamma}
   {Projective map}
   {Projective map of the plane fixing $P$}
   {The map that fixes $P=(1:0:2)$ and has order 14 on the 42 passant-join neighbors of $P$.}
-  {Its three orbits are listed explicitly.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{i}
   {Orbit index}
   {Element of $\mathbf Z/14$}
   {The exponent of $\gamma$ that names a point of an orbit.}
-  {Also the first index in a difference $j-i$.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{j}
   {Orbit index}
   {Element of $\mathbf Z/14$}
   {The index of the second point when the difference $j-i$ is recorded.}
-  {The table lists the differences for which two points are adjacent.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{\mathbf Z/14}
   {Index ring}
   {Cyclic group of order 14}
   {The indices of the points in each $\gamma$-orbit are taken in this group.}
-  {The three orbits cover the 42 neighbors.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{A_i}
   {First orbit}
   {Point of a $\gamma$-orbit}
   {$A_i=\gamma^i(1:1:7)$. The five-clique found is $A_0,B_6,B_{12},C_1,C_3$.}
-  {These letters name points, not the relation matrices of later sections.}
+  {}
   {sec:tangent-weight-eight}
 \ReaderAlias{sec:tangent-weight-eight}{A_i}{A_0}
 
@@ -330,7 +330,7 @@
   {Second orbit}
   {Point of a $\gamma$-orbit}
   {$B_i=\gamma^i(1:1:6)$.}
-  {The letter does not name the operator $B$ of Section 4.}
+  {}
   {sec:tangent-weight-eight}
 \ReaderAlias{sec:tangent-weight-eight}{B_i}{B_6,B_{12}}
 
@@ -338,7 +338,7 @@
   {Third orbit}
   {Point of a $\gamma$-orbit}
   {$C_i=\gamma^i(1:2:10)$.}
-  {The matrix $C$ is written without a subscript.}
+  {}
   {sec:tangent-weight-eight}
 \ReaderAlias{sec:tangent-weight-eight}{C_i}{C_1,C_3}
 
@@ -346,56 +346,56 @@
   {Local graph matrix}
   {Symmetric matrix of order 42}
   {Written in circulant blocks. Its diagonal is 40 and it has entry $-10$ on every edge of the local graph.}
-  {It is positive semidefinite of rank 28.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:clique-bound}{v}
   {Clique vector}
   {Zero-one vector}
   {The characteristic vector of a clique of the local graph.}
-  {The quadratic form gives $v^{\mathsf T}Cv=10c(5-c)$.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:clique-bound}{c}
   {Clique size}
   {Positive integer}
   {The number of vertices in a clique of the local graph.}
-  {It is not the codeword $c$ of the introduction or the pair count.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:psd-certificate}{\chi_C}
   {Characteristic polynomial}
   {Polynomial of degree 42}
   {The characteristic polynomial of $C$, given as a product of two quadratics and the squares of $f$ and $g$.}
-  {Its nonzero factors have alternating coefficients.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:psd-certificate}{f}
   {First sextic factor}
   {Polynomial of degree six}
   {A factor of $\chi_C$ that occurs squared.}
-  {Different from the function $f$ of Section 3.2.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:psd-certificate}{g}
   {Second sextic factor}
   {Polynomial of degree six}
   {The other factor of $\chi_C$ that occurs squared.}
-  {Different from the function $f$ of Section 3.2.}
+  {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{par:psd-certificate}{x}
   {Polynomial variable}
   {Indeterminate}
   {The variable of $\chi_C$, $f$ and $g$.}
-  {In the rest of the subsection $x$ is a coordinate.}
+  {}
   {par:psd-certificate}
 
 \ReaderSymbol{par:psd-certificate}{t}
   {Evaluation parameter}
   {Nonnegative real number}
   {Each nonzero factor is positive at $-t$ for $t\ge0$, because its coefficients alternate in sign.}
-  {In the rest of the subsection $t$ is the Segre integer 7.}
+  {}
   {par:psd-certificate}
 \ReaderAlias{par:psd-certificate}{t}{t\ge0,-t}
 
@@ -406,14 +406,14 @@
   {Hypothetical support}
   {Set of ten internal points}
   {The support of a possible word of weight ten.}
-  {Both shapes found are shown to be impossible.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{n_i}
   {Passant count}
   {Nonnegative integer}
   {The number of passants meeting $S$ in exactly $i$ points.}
-  {Parity makes every occurring $i$ even.}
+  {}
   {sec:weight-ten}
 \ReaderAlias{sec:weight-ten}{n_i}{n_2,n_4,n_6,n_8}
 
@@ -421,42 +421,42 @@
   {Intersection size}
   {Even integer}
   {The number of points of $S$ on a passant.}
-  {Not an orbit index.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{m}
   {Cycle vertices}
   {Integer}
   {The number of vertices of the secant graph on $S$ that lie on cycles. The graph then has $m$ edges.}
-  {The cases $m=6$ and $m=10$ remain.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{X}
   {Joinable set}
   {Set of internal points}
   {The internal points passantly joined to all four fixed points of a four-subset of a passant.}
-  {It is not a homogeneous coordinate.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{D_{14}}
   {Passant stabilizer}
   {Dihedral group of order 14}
   {The effective stabilizer of a passant acts as this group on the seven internal points of the passant.}
-  {Four orbits on four-subsets.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{(G_0)_P}
   {Point stabilizer}
   {Subgroup of $G_0$}
   {The stabilizer of the internal point $P$, isomorphic to $D_{28}$.}
-  {It has thirty-three orbits on the 595 pairs.}
+  {}
   {sec:weight-ten}
 
 \ReaderSymbol{sec:weight-ten}{D_{28}}
   {Point stabilizer}
   {Dihedral group of order 28}
   {The stabilizer of an internal point in $\PGL(2,13)$.}
-  {Also the normalizer of a nonsplit torus.}
+  {}
   {sec:weight-ten}
 
 % ---------------------------------------------------------------- 3 Minimum geometry and weighted pairs
@@ -467,14 +467,14 @@
   {Fixed point}
   {Internal point}
   {A support point fixed for the exhaustion, or a point on which a stabilizer or relation is computed.}
-  {There are 35 secant neighbors and seven passant fibres of six eligible points.}
+  {}
   {sec:minimum-geometry}
 
 \ReaderSymbol{sec:minimum-geometry}{s}
   {Secant neighbors}
   {Integer}
   {The number of secant neighbors of the fixed point in a support, which pencil parity restricts to 0, 2 or 4.}
-  {It gives the four fixed-point domains.}
+  {}
   {sec:minimum-geometry}
 
 % ---- 3.1 One octahedral and three toric families
@@ -491,140 +491,140 @@
   {Conic parameter}
   {Element of $\F_{13}$ or infinity}
   {The conic is parametrized by $(t^2:t:1)$. The involution $j_P$ and its secant pairs are written in $t$.}
-  {The value infinity is the usual point at infinity.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{x}
   {First coordinate}
   {Element of $\F_{13}$}
   {The first coordinate of $P=(x:y:z)$, and the unknown of the quadratic $Ax^2+Bx+C/r$.}
-  {For $S_r(e)$ it ranges over the nonzero elements.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{y}
   {Second coordinate}
   {Element of $\F_{13}$}
   {The second coordinate of $P=(x:y:z)$.}
-  {Used with $x$ and $z$.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{z}
   {Third coordinate}
   {Element of $\F_{13}$}
   {The third coordinate of $P=(x:y:z)$.}
-  {Used with $x$ and $y$.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{j_P}
   {Matching involution}
   {Fixed-point-free involution of the conic}
   {$j_P(t)=(yt-x)/(zt-y)$. Its seven two-element orbits are the seven secants through $P$.}
-  {It reads an internal point as a perfect matching of the fourteen conic points.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{J_P}
   {Matrix of the involution}
   {Two-by-two matrix}
   {The matrix of $j_P$. It satisfies $J_P^2=(y^2-xz)I$.}
-  {Defined up to scalar as a projective map.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{I}
   {Identity matrix}
   {Two-by-two matrix}
   {The identity matrix in $J_P^2=(y^2-xz)I$.}
-  {Not the incidence set of Section 5.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{e}
   {Chord}
   {Pair of conic points}
   {A chord of the conic, carried to $\{0,\infty\}$ by a projective map.}
-  {The three supports over a chord are indexed by $r$.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{\infty}
   {Point at infinity}
   {Point of the conic}
   {The point at infinity of the parametrization by $t$.}
-  {One endpoint of the normalized chord.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{N_e}
   {Chord stabilizer}
   {Dihedral group of order 24}
   {The setwise stabilizer of the chord $e$.}
-  {It is also the stabilizer of each support over $e$.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{r}
   {Pencil parameter}
   {Element of $\F_{13}$}
   {One of 2, 5, 11, equivalently $\chi(r)=-1$ and $\chi(r-1)=1$. Each indexes a support over the chord.}
-  {Section 3.2 uses $r$ for a relation value.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{S_r}
   {Toric support}
   {Twelve-point set}
   {$S_r(e)$ is the punctured pencil conic $y^2=rxz$ minus the chord $e$. It has twelve internal points.}
-  {Every passant meets it in zero or two points.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{\chi}
   {Quadratic character}
   {Function on $\F_{13}$}
   {The paper writes $\chi(r)=-1$ and $\chi(r-1)=1$ for the three parameters.}
-  {The manuscript does not restate the definition. The values for $r=2,5,11$ are those of the nonsquares.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{\Delta}
   {Discriminant quantity}
   {Element of $\F_{13}$}
   {$\Delta=1-r^{-1}=(r-1)/r$, a nonsquare, which makes all twelve points internal.}
-  {Section 3.2 uses $\Delta$ for a function of a point.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{A}
   {Line coefficient}
   {Element of $\F_{13}$}
   {The coefficient of $X$ in a passant $AX+BY+CZ=0$.}
-  {Passants avoid the endpoints of the chord, so $A$ and $C$ are nonzero.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{B}
   {Line coefficient}
   {Element of $\F_{13}$}
   {The coefficient of $Y$ in a passant $AX+BY+CZ=0$.}
-  {If a passant met $S_r(e)$ once, the quadratic would have a double root and $B^2-4AC=B^2(1-r)$ would be a square.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{C}
   {Line coefficient}
   {Element of $\F_{13}$}
   {The coefficient of $Z$ in a passant $AX+BY+CZ=0$.}
-  {Not the matrix $C$ of Section 2.1.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{O}
   {Octahedral subgroup}
   {Subgroup of $G_0$ of order 24}
   {Generated by two displayed matrices. It is isomorphic to $S_4$, with conic orbits of sizes six and eight.}
-  {It is the stabilizer of the octahedral minimum support.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{X_O}
   {Octahedral support}
   {Twelve-point set}
   {The unique twelve-point suborbit of $O$ with matching profile (2,3).}
-  {Its stabilizer in $G_0$ is $O$.}
+  {}
   {sec:minimum-families}
 
 \ReaderSymbol{sec:minimum-families}{\operatorname{Stab}_{G_0}}
   {Stabilizer}
   {Subgroup}
   {$\operatorname{Stab}_{G_0}(X_O)$ is the subgroup of $G_0$ fixing the set $X_O$.}
-  {The check shows that it equals $O$.}
+  {}
   {sec:minimum-families}
 
 % ---- 3.2 Exact arity-two reconstruction
@@ -642,7 +642,7 @@
   {Coordinates of the points}
   {Elements of $\F_{13}$}
   {The coordinates of $P=(x_P:y_P:z_P)$ and of $Q$. Products such as $y_Py_Q$ in $\beta$ are products of coordinates.}
-  {The unsubscripted $x,y,z$ are the coordinates of a single point.}
+  {}
   {sec:pair-reconstruction}
 \ReaderAlias{sec:pair-reconstruction}{x_P}{y_P,z_P,y_Py_Q,x_Pz_Q,z_Px_Q,x_Pz_P}
 
@@ -650,56 +650,56 @@
   {First coordinate}
   {Element of $\F_{13}$}
   {The first coordinate of a point $P=(x:y:z)$, whose polar line is $P^\perp=(-z:2y:-x)$.}
-  {Used with $y$ and $z$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{y}
   {Second coordinate}
   {Element of $\F_{13}$}
   {The second coordinate of a point $P=(x:y:z)$.}
-  {Used with $x$ and $z$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{z}
   {Third coordinate}
   {Element of $\F_{13}$}
   {The third coordinate of a point $P=(x:y:z)$.}
-  {Used with $x$ and $y$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\Delta}
   {Point discriminant}
   {Function on internal points}
   {$\Delta(P)=y_P^2-x_Pz_P$.}
-  {Section 3.1 uses $\Delta$ for the constant $1-r^{-1}$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\beta}
   {Polar bilinear form}
   {Symmetric function of two points}
   {$\beta(P,Q)=2y_Py_Q-x_Pz_Q-z_Px_Q$. The point $Q$ lies on the polar line of $P$ exactly when it vanishes.}
-  {It is only defined here in the coordinates of the model.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\rho}
   {Relation label}
   {Function on pairs of distinct internal points}
   {$\rho(P,Q)=\beta(P,Q)^2/(\Delta(P)\Delta(Q))$. It takes the six values 0, 1, 3, 9, 10, 12.}
-  {The six relations form the elliptic scheme.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{r}
   {Relation value}
   {Element of $\F_{13}$}
   {One of the six values taken by $\rho$.}
-  {Section 3.1 uses $r$ for a pencil parameter.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{A_r}
   {Relation matrix}
   {Adjacency matrix}
   {The adjacency matrix of the off-diagonal relation $\rho(P,Q)=r$. The relation $A_0$ is the polar line, with valency 7, so it is $M$ up to row order.}
-  {The relations $A_1$ and $A_3$ both have concurrence 6 and are told apart by $d_7$.}
+  {}
   {sec:pair-reconstruction}
 \ReaderAlias{sec:pair-reconstruction}{A_r}{A_0,A_1,A_3,A_9,A_{10},A_{12}}
 
@@ -707,56 +707,56 @@
   {Minimum support}
   {Member of $\mathcal H$}
   {A support of a minimum word, counted in $c(P,Q)$.}
-  {Not the hypothetical weight-ten support of Section 2.2.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{R}
   {Third point}
   {Internal point}
   {A point counted in $d_7(P,Q)$.}
-  {Not the matrix $R_{\mathcal H}$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{d_7}
   {Common-neighbor count}
   {Integer function of a pair}
   {The number of points $R$ with concurrence 7 to both $P$ and $Q$.}
-  {It equals 2 on $A_1$ and 4 on $A_3$.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{u}
   {Cross ratio}
   {Element of $\F_{13}$}
   {The cross ratio of Hollmann and Xiang, taken modulo inversion.}
-  {Used only in the comparison with their labels.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{f}
   {Label function}
   {Function}
   {$f(u)=1/4+1/(-2+u+u^{-1})$, which gives the modified label $\lambda$.}
-  {Different from the polynomial factor $f$ of Section 2.1.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\lambda}
   {Modified label}
   {Element of $\F_{13}$}
   {The label $f(u)$, which equals $9\rho(P,Q)$ after the paper's change of coordinates.}
-  {Used only in the comparison with Hollmann and Xiang.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\widehat\rho_{\rm HX}}
   {Hollmann-Xiang relation label}
   {Function on pairs of polar lines}
   {The label given by their cross-ratio formula for the polar lines $P^\perp,Q^\perp$. It equals $9\rho(P,Q)$.}
-  {The identification swaps the first two conic coordinates.}
+  {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{P^\perp}
   {Polar line}
   {Line of the plane}
   {The polar line of $P=(x:y:z)$, with coordinates $(-z:2y:-x)$. It contains $Q$ exactly when $\beta(P,Q)=0$.}
-  {Conic polarity identifies the 78 internal points with the 78 passant lines.}
+  {}
   {sec:pair-reconstruction}
 \ReaderAlias{sec:pair-reconstruction}{P^\perp}{Q^\perp}
 
@@ -764,7 +764,7 @@
   {Full symmetric group}
   {Symmetric group on 78 points}
   {The automorphism group of the constant unary datum on the 78 coordinates.}
-  {The marked presentation has the far smaller group $\PGL(2,13)$.}
+  {}
   {sec:pair-reconstruction}
 
 % ---------------------------------------------------------------- 4 The hidden field, spanning, and automorphisms
@@ -787,14 +787,14 @@
   {Identity operator}
   {Identity matrix of order 78}
   {The identity on $\F_2^{78}$. It is the first of the seven basis elements of the binary Bose-Mesner algebra.}
-  {Not the set of involutions of Section 5.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{e_K}
   {Projection onto the code}
   {Idempotent operator}
   {$e_K=I+A_0^2=A_9+A_{10}+A_{12}$. It satisfies $e_K^2=e_K$ and has image $K$, of rank 36.}
-  {It satisfies $A_0e_K=A_1e_K=A_3e_K=0$.}
+  {}
   {sec:hidden-field}
 \ReaderAlias{sec:hidden-field}{e_K}{e_Kx}
 
@@ -802,28 +802,28 @@
   {Vector of the code}
   {Element of $K$}
   {A vector of $K$ on which $B$ and $e_K$ are tested.}
-  {Used for $Bx=0$ and $e_Kx=x$.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{B}
   {Marked operator}
   {Operator $A_9$ on $K$}
   {$B=A_9$. It is injective on $K$ with $B^3+B^2+I=0$, and $A_{10},A_{12}$ act as $B^2,B^4$.}
-  {It generates the field $\F_2[B]\cong\F_8$.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{t}
   {Polynomial variable}
   {Indeterminate}
   {The variable of $1+t+t^2+t^4=(t+1)(t^3+t^2+1)$.}
-  {It is not the conic parameter of Section 3.1.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{N_i}
   {Orbit support matrix}
   {Matrix of size 91 by 78}
   {The support matrix of the $i$-th orbit of minimum words. Every point lies on fourteen supports of the orbit.}
-  {The Gram matrices $N_i^{\mathsf T}N_i$ are $A_9,A_9,A_{12},A_{10}$ modulo 2.}
+  {}
   {sec:hidden-field}
 \ReaderAlias{sec:hidden-field}{N_i}{N_1,N_2,N_3,N_4}
 
@@ -831,21 +831,21 @@
   {Index}
   {Integer}
   {The index of an orbit $N_i$, or of an anchor $P_i$.}
-  {Runs over 1 to 4 for the orbits and 0 to 3 for the anchors.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{P}
   {Variable point}
   {Internal point}
   {A point whose relations to the four anchors are tested.}
-  {The map $P\longmapsto([P=P_i],\rho(P,P_i))$ is injective on the 78 points.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{P_0}
   {Anchor}
   {Internal point}
   {One of the four anchors $(1:0:2)$, $(1:1:7)$, $(1:0:7)$, $(1:1:3)$.}
-  {The first three form a regular orbit and the fourth is forced.}
+  {}
   {sec:hidden-field}
 \ReaderAlias{sec:hidden-field}{P_0}{P_1,P_2,P_3,P_i}
 
@@ -853,14 +853,14 @@
   {Intersection number}
   {Integer of the elliptic scheme}
   {For a pair in relation $A_{10}$, the number of points in relation 3 to the first and 9 to the second.}
-  {Here $p_{3,9}^{10}=2$, which gives the 2184 ordered triples.}
+  {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{\operatorname{End}_{\F_2\operatorname{PSL}(2,13)}}
   {Commutant}
   {Endomorphism ring}
   {The ring of endomorphisms of $K$ that commute with the indicated group over $\F_2$.}
-  {It equals $\F_8$ for both $\operatorname{PSL}(2,13)$ and $\PGL(2,13)$.}
+  {}
   {sec:hidden-field}
 \ReaderAlias{sec:hidden-field}{\operatorname{End}_{\F_2\operatorname{PSL}(2,13)}}{\operatorname{End}_{\F_2\operatorname{PGL}(2,13)}}
 
@@ -875,70 +875,70 @@
   {Recovered group}
   {Group, isomorphic to $\PGL(2,13)$}
   {$G=\Aut(\mathcal H)$, the group recovered from the pair data. A chosen isomorphism to $\PGL(2,13)$ selects no frame.}
-  {It is defined without coordinates. The theorem identifies it with $\Aut(K)=\PGL(2,13)$.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\operatorname{Syl}_{13}}
   {Sylow subgroups}
   {Set of subgroups}
   {$\operatorname{Syl}_{13}(G)$ is the set of Sylow-13 subgroups of $G$.}
-  {There are fourteen, with normalizers of order 156.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\Omega}
   {Recovered conic points}
   {Set of 14 Sylow subgroups}
   {$\Omega=\operatorname{Syl}_{13}(G)$. Conjugation acts sharply three-transitively.}
-  {It has fourteen elements and plays the role of the points of the conic in the recovered plane.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\mathcal I}
   {Involutions}
   {Set of 169 involutions of $G$}
   {The involutions of $G$, which become the remaining points of the plane.}
-  {They fall into the 78 internal points and the 91 external points.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\Pi}
   {Index set of the plane}
   {Disjoint union of $\Omega$ and $\mathcal I$}
   {Indexes both the 183 points and the polar lines of the recovered plane.}
-  {Incidence is defined by three intrinsic rules.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{U}
   {Conic point}
   {Element of $\Omega$}
   {A Sylow subgroup, regarded as a point of the conic.}
-  {It is incident with its own polar line and no other conic point.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{i}
   {Involution}
   {Element of $\mathcal I$}
   {An involution of $G$, taken distinct from a second involution $j$.}
-  {Incidence of $i$ with $j^\perp$ means that $ij$ is an involution.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{j}
   {Involution}
   {Element of $\mathcal I$}
   {An involution of $G$, which may normalize a Sylow subgroup $U$.}
-  {Distinct from $i$ when $ij$ is tested.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{ij}
   {Product of involutions}
   {Element of $G$}
   {The product of $i$ and $j$. It is an involution exactly when $i\in j^\perp$.}
-  {A product in the group, not an incidence.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{U^\perp}
   {Polar line}
   {Line indexed by $\Pi$}
   {The polar line of an element of $\Pi$. Incidence with it is defined by the three rules.}
-  {In the adjoint model it is the orthogonal of the matrix line under the trace form.}
+  {}
   {sec:ambient-plane}
 \ReaderAlias{sec:ambient-plane}{U^\perp}{j^\perp}
 
@@ -946,49 +946,49 @@
   {Traceless matrix}
   {Element of $\mathfrak{sl}_2(\F_{13})$}
   {A traceless two-by-two matrix, which satisfies $A^2=-\det(A)I$.}
-  {Taken up to scalar to give a point of the standard plane.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{B}
   {Traceless matrix}
   {Element of $\mathfrak{sl}_2(\F_{13})$}
   {A second traceless matrix, used in the trace form.}
-  {Not the operator $B$ of Section 4.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{I}
   {Identity matrix}
   {Two-by-two matrix}
   {The identity in $A^2=-\det(A)I$.}
-  {Not the operator $I$ of Section 4.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\mathbf P^1(\F_{13})}
   {Projective line}
   {Set of 14 points}
   {The line on which $G$ acts. In the standard model a Sylow subgroup is the unipotent group fixing one of its points.}
-  {Not the projective line $\mathbb P^1(\F_5)$ of the series coda.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\mathbf P(\mathfrak{sl}_2(\F_{13}))}
   {Standard plane}
   {Projective plane of traceless matrices}
   {The standard plane identified with $\PG(2,13)$. Its singular lines form the nilpotent conic.}
-  {Used only to prove that the intrinsic rules give the marked conic plane.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{\langle A,B\rangle}
   {Trace form}
   {Bilinear form}
   {$\langle A,B\rangle=\operatorname{tr}(AB)$, the polar form of the determinant conic.}
-  {Orthogonality for distinct involutions means that their product is an involution.}
+  {}
   {sec:ambient-plane}
 
 \ReaderSymbol{sec:ambient-plane}{D_{28}}
   {Coordinate stabilizer}
   {Dihedral group of order 28}
   {The stabilizer of an original coordinate, a nonsplit-torus normalizer. It equals the centralizer of its central involution.}
-  {It identifies the 78 coordinates with the involution class of centralizer order 28.}
+  {}
   {sec:ambient-plane}
 
 % ---------------------------------------------------------------- 7 Conclusion
@@ -1002,28 +1002,28 @@
   {Carrier of the series}
   {Projective line over $\F_5$}
   {Its six points are the common carrier of the six papers, with the action of $A_5$.}
-  {Not the line $\mathbf P^1(\F_{13})$ of Section 5.}
+  {}
   {clebsch-rigidity-from-sparse-shadows}
 
 \ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{A_5}
   {Group acting on the six points}
   {Group}
   {The group acting on the six points of $\mathbb P^1(\F_5)$. The cubic threefolds of the pencil are invariant under it.}
-  {Paper IV meets this carrier only through a comparison of a sign torsor with its own field $\F_8$.}
+  {}
   {clebsch-rigidity-from-sparse-shadows}
 
 \ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{z}
   {Pencil coordinate}
   {Coordinate on a modular curve}
   {Each value of $z$ names a member of the pencil of $A_5$-invariant cubic threefolds.}
-  {The conference cubic is at $z=0$ and the chordal pair at $z=5$.}
+  {}
   {clebsch-rigidity-from-sparse-shadows}
 
 \ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{X_0(3)}
   {Parameter curve}
   {Modular curve}
   {This curve parametrizes the pencil of $A_5$-invariant cubic threefolds.}
-  {The Fermat and Klein cubics lie at complex-multiplication points.}
+  {}
   {clebsch-rigidity-from-sparse-shadows}
 
 % ---------------------------------------------------------------- References
@@ -1034,5 +1034,5 @@
   {Field size in a cited title}
   {Prime power}
   {In the titles of the cited papers, $q$ is a general prime power.}
-  {Not the value 13 used in this paper.}
+  {}
   {sec:introduction}
