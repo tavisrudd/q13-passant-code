@@ -97,7 +97,7 @@ def check_evidence_hash() -> None:
 
 def build_pdf(build_root: Path) -> bytes:
     """Build the manuscript from a clean copy of the tracked source."""
-    for name in (SOURCE, ANNOTATIONS):
+    for name in (SOURCE, ANNOTATIONS, "clebsch-series-coda.tex"):
         shutil.copy2(PAPER / name, build_root / name)
     for extra in PAPER.glob("*.bib"):
         shutil.copy2(extra, build_root / extra.name)

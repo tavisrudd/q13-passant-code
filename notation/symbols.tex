@@ -174,14 +174,14 @@
 \ReaderSymbol{sec:introduction}{\operatorname{PSL}}
   {Projective special linear group}
   {Group}
-  {$\operatorname{PSL}(2,13)$ is the group in the cited module theorem, whose simple modules are twelve-dimensional.}
+  {The group $\operatorname{PSL}(2,13)$ acting on $K$. Over the algebraic closure of $\F_2$, the code splits into three non-isomorphic simple constituents of dimension twelve.}
   {}
   {sec:hidden-field}
 
 \ReaderSymbol{sec:introduction}{\alpha}
   {Eigenvalue}
   {Root of a cubic}
-  {The three eigenvalues $\alpha,\alpha^2,\alpha^4$ of $A_9$ mark the three constituents.}
+  {A root in $\F_8$ of $t^3+t^2+1$ over $\F_2$, determined up to Frobenius. The eigenvalues $\alpha,\alpha^2,\alpha^4$ of $A_9$ distinguish the three constituents.}
   {}
   {prop:hidden-field}
 
@@ -205,9 +205,9 @@
   {sec:distance}
 
 \ReaderSymbol{sec:distance}{X}
-  {Homogeneous coordinate}
-  {Coordinate of the plane}
-  {The conic model is $XZ-Y^2=0$. The tangent product $T_P(X)$ is evaluated at a coordinate vector $X$.}
+  {Plane coordinate or tangent-product argument}
+  {Scalar or vector}
+  {In $XZ-Y^2=0$ the letter $X$ is the first homogeneous coordinate. In $T_P(X)$ it denotes the entire coordinate vector at which the linear forms are evaluated.}
   {}
   {sec:distance}
 
@@ -227,16 +227,16 @@
 
 % ---- 2.1 The tangent obstruction in weight eight
 \ReaderSymbol{sec:tangent-weight-eight}{Q}
-  {Support point}
+  {Second point of the triple}
   {Internal point}
-  {A second point of the hypothetical weight-eight support.}
+  {The second internal point of the pairwise-passant triple $(P,Q,R)$. In the local graph it ranges over the $42$ passant-join neighbors of $P$, including candidates outside the hypothetical support.}
   {}
   {sec:tangent-weight-eight}
 
 \ReaderSymbol{sec:tangent-weight-eight}{R}
-  {Support point}
+  {Third point of the triple}
   {Internal point}
-  {A third point of the hypothetical weight-eight support.}
+  {The third internal point of the pairwise-passant triple $(P,Q,R)$. In the local graph it ranges over the $42$ passant-join neighbors of $P$, including candidates outside the hypothetical support.}
   {}
   {sec:tangent-weight-eight}
 
@@ -342,6 +342,14 @@
   {sec:tangent-weight-eight}
 \ReaderAlias{sec:tangent-weight-eight}{C_i}{C_1,C_3}
 
+\ReaderSymbol{sec:tangent-weight-eight}{AA}
+  {Orbit pairs}
+  {Row labels in the difference table}
+  {In row $XY$ the listed residues are the differences $j-i$ modulo $14$ for which $X_i$ and $Y_j$ are adjacent in the local graph on the $42$ neighbors of $P$. The letters refer to the three orbits $A_i,B_i,C_i$ of $\gamma$.}
+  {}
+  {sec:tangent-weight-eight}
+\ReaderAlias{sec:tangent-weight-eight}{AA}{AB,AC,BB,BC,CC}
+
 \ReaderSymbol{sec:tangent-weight-eight}{C}
   {Local graph matrix}
   {Symmetric matrix of order 42}
@@ -366,7 +374,7 @@
 \ReaderSymbol{par:psd-certificate}{\chi_C}
   {Characteristic polynomial}
   {Polynomial of degree 42}
-  {The characteristic polynomial of $C$, given as a product of two quadratics and the squares of $f$ and $g$.}
+  {The characteristic polynomial $\chi_C(x)=x^{14}(x^2-94x+279)(x^2-26x+135)f(x)^2g(x)^2$ of the local matrix $C$.}
   {}
   {sec:tangent-weight-eight}
 
@@ -483,7 +491,10 @@
 \ReaderUse{sec:minimum-families}{sec:introduction}{G_0}
 \ReaderUse{sec:minimum-families}{sec:introduction}{S_4}
 \ReaderUse{sec:minimum-families}{sec:introduction}{D_{24}}
-\ReaderUse{sec:minimum-families}{sec:distance}{X}
+\ReaderSymbol{sec:minimum-families}{X}
+  {First homogeneous coordinate}{Scalar}
+  {The first coordinate of the plane model $XZ-Y^2=0$, used in the line equation $AX+BY+CZ=0$.}
+  {}{sec:distance}
 \ReaderUse{sec:minimum-families}{sec:distance}{Y}
 \ReaderUse{sec:minimum-families}{sec:distance}{Z}
 
@@ -669,22 +680,22 @@
 
 \ReaderSymbol{sec:pair-reconstruction}{\Delta}
   {Point discriminant}
-  {Function on internal points}
-  {$\Delta(P)=y_P^2-x_Pz_P$.}
+  {Quadratic form on coordinate representatives}
+  {For a chosen representative of $P$, $\Delta(P)=y_P^2-x_Pz_P$. Scaling the representative by a nonzero scalar multiplies this value by its square.}
   {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\beta}
   {Polar bilinear form}
-  {Symmetric function of two points}
-  {$\beta(P,Q)=2y_Py_Q-x_Pz_Q-z_Px_Q$. The point $Q$ lies on the polar line of $P$ exactly when it vanishes.}
+  {Symmetric bilinear form on coordinate representatives}
+  {On representatives, $\beta(P,Q)=2y_Py_Q-x_Pz_Q-z_Px_Q$. Its vanishing is independent of the representatives and means that $Q$ lies on the polar of $P$.}
   {}
   {sec:pair-reconstruction}
 
 \ReaderSymbol{sec:pair-reconstruction}{\rho}
   {Relation label}
-  {Function on pairs of distinct internal points}
-  {$\rho(P,Q)=\beta(P,Q)^2/(\Delta(P)\Delta(Q))$. It takes the six values 0, 1, 3, 9, 10, 12.}
+  {Function on pairs of internal points}
+  {The invariant $\rho(P,Q)=\beta(P,Q)^2/(\Delta(P)\Delta(Q))$. On distinct internal points the values are $0,1,3,9,10,12$. The formula also applies when an anchor is compared with itself.}
   {}
   {sec:pair-reconstruction}
 
@@ -698,7 +709,7 @@
 \ReaderSymbol{sec:pair-reconstruction}{A_r}
   {Relation matrix}
   {Adjacency matrix}
-  {The adjacency matrix of the off-diagonal relation $\rho(P,Q)=r$. The relation $A_0$ is the polar line, with valency 7, so it is $M$ up to row order.}
+  {The adjacency matrix for distinct internal points satisfying $\rho(P,Q)=r$. The matrix $A_0$ records polar incidence $Q\in P^\perp$, with seven neighbors per point. It is $M$ after indexing the lines by polarity.}
   {}
   {sec:pair-reconstruction}
 \ReaderAlias{sec:pair-reconstruction}{A_r}{A_0,A_1,A_3,A_9,A_{10},A_{12}}
@@ -719,8 +730,8 @@
 
 \ReaderSymbol{sec:pair-reconstruction}{d_7}
   {Common-neighbor count}
-  {Integer function of a pair}
-  {The number of points $R$ with concurrence 7 to both $P$ and $Q$.}
+  {Count for a concurrence-six pair}
+  {For a pair with $c(P,Q)=6$, the number of points $R$ such that $c(P,R)=c(Q,R)=7$.}
   {}
   {sec:pair-reconstruction}
 
@@ -807,8 +818,8 @@
 
 \ReaderSymbol{sec:hidden-field}{B}
   {Marked operator}
-  {Operator $A_9$ on $K$}
-  {$B=A_9$. It is injective on $K$ with $B^3+B^2+I=0$, and $A_{10},A_{12}$ act as $B^2,B^4$.}
+  {Binary matrix of order 78}
+  {The matrix $B=A_9$ has image $K$. Its restriction to $K$ is injective and satisfies $B^3+B^2+I=0$. On $K$, $A_{10}$ and $A_{12}$ act as $B^2$ and $B^4$.}
   {}
   {sec:hidden-field}
 
@@ -835,9 +846,9 @@
   {sec:hidden-field}
 
 \ReaderSymbol{sec:hidden-field}{P}
-  {Variable point}
+  {Internal point in the scheme}
   {Internal point}
-  {A point whose relations to the four anchors are tested.}
+  {The point fixed at $(1:0:2)$ for intersection counts. In the anchor signature it ranges over all $78$ internal points.}
   {}
   {sec:hidden-field}
 
@@ -1005,6 +1016,13 @@
   {}
   {clebsch-rigidity-from-sparse-shadows}
 
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\Omega}
+  {Six points of the programme map}
+  {Set with an $A_5$ action}
+  {The six points of $\mathbb P^1(\F_5)$ on which $A_5$ acts in the series diagram.}
+  {}
+  {fig:programme-map}
+
 \ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{A_5}
   {Group acting on the six points}
   {Group}
@@ -1027,8 +1045,14 @@
   {clebsch-rigidity-from-sparse-shadows}
 
 % ---------------------------------------------------------------- References
-\ReaderUse{references}{paper-start}{\PG}
-\ReaderUse{references}{paper-start}{\PGL}
+\ReaderSymbol{references}{\PG}
+  {Finite projective plane}{Plane}
+  {In the cited titles $\PG(2,q)$ is the projective plane over $\F_q$ with $q^2+q+1$ points and as many lines.}
+  {}{references}
+\ReaderSymbol{references}{\PGL}
+  {Projective general linear group}{Group}
+  {In the cited titles $\PGL(2,q)$ is the group of invertible two-by-two matrices over $\F_q$ modulo nonzero scalar matrices.}
+  {}{references}
 
 \ReaderSymbol{references}{q}
   {Field size in a cited title}
